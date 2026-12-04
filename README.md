@@ -16,7 +16,7 @@ I enjoy building hands-on projects to understand how cloud infrastructure works,
 - 🌐 Practising AWS networking with VPCs, private/public subnets, VPC Peering, and Transit Gateway.
 - 🔐 Interested in cybersecurity, network analysis, and infrastructure security.
 - 🐧 Learning and working with Linux, Windows Server, and AWS CLI.
-- 📚 Preparing for the AWS Certified Cloud Practitioner exam.
+- 📚 AWS Certified Cloud Practitioner.
 - 💻 Continuously improving my cloud, networking, and automation skills.
 
 ---
@@ -113,7 +113,7 @@ A network-analysis research project that studies the structural importance of no
 
 - AWS Cloud Foundations — 2025
 - Python Fundamentals Bootcamp — 2024
-- Preparing for AWS Certified Cloud Practitioner
+- AWS Certified Cloud Practitioner (CLF-C02), 2026
 
 ---
 

@@ -115,6 +115,8 @@ A network-analysis research project that studies the structural importance of no
 - Python Fundamentals Bootcamp — 2024
 - AWS Certified Cloud Practitioner (CLF-C02), 2026
 
+<img src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner badge" width="110" />
+
 ---
 
 ## 🌐 Connect With Me
